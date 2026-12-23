@@ -9,7 +9,8 @@ The Kinora nodes live in SourceIO's **SourceIO Model Definition** node tree. In 
 ## Kinora nodes
 
 - [Kinora model output](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraModelOutputNode) — collects the model and exports it.
-- [Kinora PBR Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraPbrMaterialNode) — describes one material and its textures.
+- [Kinora Baked Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraBakedMaterialNode) — copies a Blender material, and bakes its nodes into textures.
+- [Kinora PBR Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraPbrMaterialNode) — describes one material and its textures by hand.
 - [Kinora Eye Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraEyeMaterialNode) — the material of an eye that turns to look.
 - [Kinora Skin Family](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraSkinFamilyNode) — one skin of the model.
 
