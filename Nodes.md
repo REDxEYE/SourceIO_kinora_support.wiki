@@ -10,14 +10,16 @@ The Kinora nodes live in SourceIO's **SourceIO Model Definition** node tree. In 
 
 - [Kinora model output](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraModelOutputNode) — collects the model and exports it.
 - [Kinora PBR Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraPbrMaterialNode) — describes one material and its textures.
+- [Kinora Eye Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraEyeMaterialNode) — the material of an eye that turns to look.
 - [Kinora Skin Family](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraSkinFamilyNode) — one skin of the model.
 
 ## SourceIO nodes that you can use
 
 | For | Nodes | Notes for Kinora |
 |---|---|---|
-| Meshes | [Geometry](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOPropGeometryNode), [Model entry](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOModelEntryNode) | Collection merge, vertex animation and eyeballs are not supported. |
+| Meshes | [Geometry](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOPropGeometryNode), [Model entry](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOModelEntryNode) | Collection merge and vertex animation are not supported. |
 | Switchable parts | [Bodygroup](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOPropBodygroupNode), [Blank bodygroup choice](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOPropBlankNode) | A geometry can be used in one bodygroup only. |
+| Eyes | Eyeball | Each needs a [Kinora Eye Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraEyeMaterialNode). |
 | Attachments | [Attachment](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOPropAttachmentNode) | Needs an armature. |
 | Shape keys | [Flex rules and controllers](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes#flex-rules) | Optional. A mesh without rules gets a slider for each shape key. Once it has rules, they must drive every shape key that is not muted. |
 | Procedural bones | [Helper bone](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOHelperBoneNode), and the axis and aim bones | Jiggle bones are not supported. |
@@ -42,7 +44,7 @@ A model named `props/lamp` is written to your Kinora library like this:
 My models/models/props/lamp/
     lamp.kmodel2          mesh, skeleton, bodygroups, skins, flexes
     lamp.krig2            only with an SFM rig
-    materials/mat_*.kmat2 one for each Kinora PBR Material
+    materials/mat_*.kmat2 one for each Kinora material
     textures/tex_*.ktx2   the textures of the materials
 ```
 
