@@ -7,4 +7,5 @@
   - [Kinora PBR Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraPbrMaterialNode)
   - [Kinora Eye Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraEyeMaterialNode)
   - [Kinora Skin Family](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraSkinFamilyNode)
+  - [Kinora Vertex Groups](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraVertexGroupsNode)
 - [SourceIO Export Nodes](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes)

@@ -17,6 +17,7 @@ The final node of a Kinora export graph. It collects the parts of one model, hol
 | Procedural bones | [Helper bone](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOHelperBoneNode), axis and aim bones | yes | Bones that follow other bones. |
 | SFM rig | [SFM IK rig](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOSfmIkRigNode) | no | Written as a Kinora rig next to the model. |
 | Flex Rules | [Flex rules](https://github.com/REDxEYE/SourceIO/wiki/Export-Nodes-SourceIOFlexRulesNode) | yes | Sliders and rules that drive the shape keys. A mesh without rules gets a slider for each shape key; once it has rules, they must drive every shape key that is not muted. |
+| Vertex groups | [Kinora Vertex Groups](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraVertexGroupsNode) | yes | The vertex groups of the meshes that are written into the model. Optional. |
 | Materials | [Kinora PBR Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraPbrMaterialNode), [Kinora Baked Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraBakedMaterialNode) or [Kinora Eye Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraEyeMaterialNode) | yes | The materials of the meshes. The order does not matter: each belongs to the Blender material picked on it. |
 
 ## Outputs

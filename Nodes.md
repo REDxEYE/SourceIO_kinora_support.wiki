@@ -13,6 +13,7 @@ The Kinora nodes live in SourceIO's **SourceIO Model Definition** node tree. In 
 - [Kinora PBR Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraPbrMaterialNode) — describes one material and its textures by hand.
 - [Kinora Eye Material](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraEyeMaterialNode) — the material of an eye that turns to look.
 - [Kinora Skin Family](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraSkinFamilyNode) — one skin of the model.
+- [Kinora Vertex Groups](https://github.com/REDxEYE/SourceIO_kinora_support/wiki/Nodes-SourceIOKinoraVertexGroupsNode) — the vertex groups of the meshes that are written into the model.
 
 ## SourceIO nodes that you can use
 
