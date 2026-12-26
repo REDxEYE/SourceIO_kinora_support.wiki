@@ -44,7 +44,7 @@ The dialog of **Export Kinora Model** has two options:
 | Option | Meaning |
 |---|---|
 | Replace existing model | On by default when the model exists. |
-| Replace existing rig if one is linked | Off by default. With an SFM rig linked and a rig already there, the export stops unless you tick it. Changes that you made to the rig in Kinora are lost. |
+| Replace existing rig | Off by default: a rig that is already there stays as it is, with the changes that you made in Kinora. The export stops if that rig uses bones that the model no longer has. When on, the linked SFM rig replaces it and those changes are lost. Turn it on after you change the rest pose of the armature or the rig nodes. |
 
 ## Example workflow
 

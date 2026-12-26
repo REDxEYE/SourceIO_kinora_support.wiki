@@ -20,8 +20,12 @@ None.
 
 | Property | Meaning |
 |---|---|
-| Refresh | Lists the vertex groups of the meshes of the model that the node is linked to, each with a checkbox. The ticks stay as they are, and are saved with the node. |
-| A vertex group | Tick it to write the group into the model. A ticked group that no mesh has any more keeps its place with a warning icon. The export leaves out a ticked group that is missing or has no weight, and warns about it. |
+| Add a vertex group | Searches the vertex groups of the model's meshes by a part of their name. Choose one to add it to the list. Shown once the node is linked to a model output. |
+| List | The vertex groups that are written into the model. **X** takes one off the list; the mesh keeps it. A long list scrolls. The arrow below it opens a filter. |
+
+The export leaves out a group of the list that no mesh has any more, or that has no weight, and warns about it.
+
+![Searching the vertex groups](https://raw.githubusercontent.com/wiki/REDxEYE/SourceIO_kinora_support/images/nodes/SourceIOKinoraVertexGroupsNode-search.png)
 
 ## How it works
 
